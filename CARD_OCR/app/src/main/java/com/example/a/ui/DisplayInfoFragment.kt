@@ -106,7 +106,7 @@ class DisplayInfoFragment : Fragment(R.layout.fragment_display_info) {
                     }
             }
             .addOnFailureListener { _ ->
-                //OnFailureListener—if the model fails to download, we’ll be able to show the user an error.
+                //OnFailureListener: if the model fails to download, we’ll be able to show the user an error.
                 Toast.makeText(requireContext(), "Model Download failed", Toast.LENGTH_SHORT).show()
             }
     }
